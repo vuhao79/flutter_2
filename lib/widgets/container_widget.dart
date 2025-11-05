@@ -15,8 +15,9 @@ class ContainerWidget extends StatelessWidget {
     return Container(
       // padding: EdgeInsets.all(20),
       width: double.infinity,
-      padding: EdgeInsets.only(top: 10.0),
+      padding: EdgeInsets.symmetric(vertical: 2.0),
       child: Card(
+        // margin: EdgeInsets.zero,
         child: Padding(
           padding: EdgeInsets.all(20.0),
           child: Column(

@@ -21,6 +21,7 @@ class HomePage extends StatelessWidget {
       child: SingleChildScrollView(
         child: Column(
           children: [
+            SizedBox(height: 10.0),
             HeroWidget(title: 'Flutter Mapp', nextPage: CoursePage()),
             // ContainerWidget(title: 'Basic Layout', description: 'This is a description',),
             // ContainerWidget(title: 'Basic Layout', description: 'This is a description',),
