@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_application_2/data/classes/activity_class.dart';
-import 'package:flutter_application_2/widgets/hero_widget.dart';
 // import 'dart:convert' as convert;
 import 'dart:convert';
 import 'package:http/http.dart' as http;
